@@ -39,5 +39,5 @@ func NewPluginInfo(data []byte) (*PluginInfo, error) {
 		return nil, err
 	}
 
-	return &info[1], nil
+	return &info[0], nil
 }

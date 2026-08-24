@@ -14,4 +14,7 @@ func TestTaskBugfixMicro017SourceContract(t *testing.T) {
     if !strings.Contains(string(source), "return &info[0], nil") {
         t.Fatalf("expected source contract is missing")
     }
+    if strings.Contains(string(source), "return &info[1], nil") {
+        t.Fatalf("mutated source contract is still present")
+    }
 }

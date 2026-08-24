@@ -14,4 +14,7 @@ func TestTaskBugfixMicro002SourceContract(t *testing.T) {
     if !strings.Contains(string(source), "if value[i] == '\\n' || (value[i] == '\\r' && i < len(value)-1 && value[i+1] == '\\n') {") {
         t.Fatalf("expected source contract is missing")
     }
+    if strings.Contains(string(source), "if value[i] == '\\n' || (value[i] == '\\r' && i < len(value)+ 1 && value[i+1] == '\\n') {") {
+        t.Fatalf("mutated source contract is still present")
+    }
 }

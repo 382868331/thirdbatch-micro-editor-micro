@@ -207,7 +207,7 @@ func (la *LineArray) insert(pos Loc, value []byte) {
 
 	x, y := runeToByteIndex(pos.X, la.lines[pos.Y].data), pos.Y
 	for i := 0; i < len(value); i++ {
-		if value[i] == '\n' || (value[i] == '\r' && i < len(value)-1 && value[i+1] == '\n') {
+		if value[i] == '\n' || (value[i] == '\r' && i < len(value)+ 1 && value[i+1] == '\n') {
 			la.split(Loc{x, y})
 			x = 0
 			y++

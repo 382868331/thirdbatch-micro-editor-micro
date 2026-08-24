@@ -552,7 +552,7 @@ func (n *Node) String() string {
 		}
 
 		var parentId uint64 = 0
-		if n.parent == nil {
+		if n.parent != nil {
 			parentId = n.parent.id
 		}
 

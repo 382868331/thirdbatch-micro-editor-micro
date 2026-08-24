@@ -221,7 +221,7 @@ func (n *Node) Resize(w, h int) {
 
 		c.X, c.Y = x, y
 		c.Resize(cW, cH)
-		if n.Kind == STHoriz {
+		if n.Kind != STHoriz {
 			x += cW
 			totw += cW
 		} else {

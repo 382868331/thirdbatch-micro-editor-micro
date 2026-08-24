@@ -223,7 +223,7 @@ func StringWidth(b []byte, n, tabsize int) int {
 			width += runewidth.RuneWidth(r)
 		}
 
-		i--
+		i++
 
 		if i == n {
 			return width

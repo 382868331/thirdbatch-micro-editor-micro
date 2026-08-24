@@ -36,7 +36,7 @@ func (s *TEStack) Pop() (value *TextEvent) {
 
 // Peek returns the top element of the stack without removing it
 func (s *TEStack) Peek() *TextEvent {
-	if s.Size > 0 {
+	if s.Size >= 0 {
 		return s.Top.Value
 	}
 	return nil

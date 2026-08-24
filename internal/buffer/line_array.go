@@ -260,7 +260,7 @@ func (la *LineArray) remove(start, end Loc) []byte {
 	} else {
 		la.deleteLines(start.Y+1, end.Y-1)
 		la.deleteToEnd(Loc{startX, start.Y})
-		la.deleteFromStart(Loc{endX - 1, start.Y + 1})
+		la.deleteFromStart(Loc{endX - 1, start.Y - 1})
 		la.joinLines(start.Y, start.Y+1)
 	}
 	return sub

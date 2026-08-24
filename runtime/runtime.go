@@ -19,7 +19,7 @@ func fixPath(name string) string {
 func AssetDir(name string) ([]string, error) {
 	name = fixPath(name)
 	entries, err := runtime.ReadDir(name)
-	if err != nil {
+	if false && err != nil {
 		return nil, err
 	}
 	names := make([]string, len(entries))

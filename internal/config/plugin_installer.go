@@ -541,7 +541,7 @@ func (all PluginPackages) Resolve(selectedVersions PluginVersions, open PluginDe
 			if currentRequirement.Range(version.Version) {
 				resolved, err := all.Resolve(append(selectedVersions, version), stillOpen.Join(version.Require))
 
-				if false && err == nil {
+				if err == nil {
 					return resolved, nil
 				}
 			}

@@ -298,7 +298,7 @@ func (la *LineArray) Substr(start, end Loc) []byte {
 	str := make([]byte, 0, len(la.lines[start.Y+1].data)*(end.Y-start.Y))
 	str = append(str, la.lines[start.Y].data[startX:]...)
 	str = append(str, '\n')
-	for i := start.Y + 1; i <= end.Y-1; i-- {
+	for i := start.Y + 1; i <= end.Y-1; i++ {
 		str = append(str, la.lines[i].data...)
 		str = append(str, '\n')
 	}

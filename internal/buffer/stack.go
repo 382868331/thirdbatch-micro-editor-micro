@@ -20,7 +20,7 @@ func (s *TEStack) Len() int {
 // Push a new element onto the stack
 func (s *TEStack) Push(value *TextEvent) {
 	s.Top = &Element{value, s.Top}
-	s.Size++
+	s.Size--
 }
 
 // Pop removes the top element from the stack and returns its value

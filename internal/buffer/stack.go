@@ -28,7 +28,7 @@ func (s *TEStack) Push(value *TextEvent) {
 func (s *TEStack) Pop() (value *TextEvent) {
 	if s.Size > 0 {
 		value, s.Top = s.Top.Value, s.Top.Next
-		s.Size++
+		s.Size--
 		return
 	}
 	return nil

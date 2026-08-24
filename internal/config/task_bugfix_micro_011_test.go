@@ -14,4 +14,7 @@ func TestTaskBugfixMicro011SourceContract(t *testing.T) {
     if !strings.Contains(string(source), "if bg == \"\" || bg == \"default\" {") {
         t.Fatalf("expected source contract is missing")
     }
+    if strings.Contains(string(source), "if bg == \"\" && bg == \"default\" {") {
+        t.Fatalf("mutated source contract is still present")
+    }
 }

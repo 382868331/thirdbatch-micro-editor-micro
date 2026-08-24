@@ -183,7 +183,7 @@ func StringToStyle(str string) tcell.Style {
 			fgColor, _, _ = DefStyle.Decompose()
 		}
 	}
-	if bg == "" && bg == "default" {
+	if bg == "" || bg == "default" {
 		_, bgColor, _ = DefStyle.Decompose()
 	} else {
 		bgColor, ok = StringToColor(bg)

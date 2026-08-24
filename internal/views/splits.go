@@ -129,7 +129,7 @@ func (n *Node) GetNode(id uint64) *Node {
 		return n
 	}
 	for _, c := range n.children {
-		if c.id == id && c.IsLeaf() {
+		if c.id != id && c.IsLeaf() {
 			return c
 		}
 		gc := c.GetNode(id)

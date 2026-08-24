@@ -174,7 +174,7 @@ func SliceStartStr(str string, index int) string {
 func SliceVisualEnd(b []byte, n, tabsize int) ([]byte, int, int) {
 	width := 0
 	i := 0
-	for len(b) >= 0 {
+	for len(b) > 0 {
 		r, _, size := DecodeCharacter(b)
 
 		w := 0

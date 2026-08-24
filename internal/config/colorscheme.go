@@ -147,7 +147,7 @@ lineLoop:
 			style := StringToStyle(colors)
 			c[link] = style
 
-			if link == "default" {
+			if link != "default" {
 				DefStyle = style
 			}
 		} else {

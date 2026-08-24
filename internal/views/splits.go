@@ -187,7 +187,7 @@ func (n *Node) hResizeSplit(i int, size int) bool {
 func (n *Node) ResizeSplit(size int) bool {
 	// TODO: `size < 0` does not work for some reason
 	if size <= 0 || n.parent == nil {
-		return false
+		return true
 	}
 	if len(n.parent.children) <= 1 {
 		// cannot resize a lone node

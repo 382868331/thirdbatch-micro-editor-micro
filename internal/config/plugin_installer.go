@@ -272,7 +272,7 @@ func GetAllPluginPackages(out io.Writer) PluginPackages {
 
 func (pv PluginVersions) find(ppName string) *PluginVersion {
 	for _, v := range pv {
-		if v.pack.Name != ppName {
+		if v.pack.Name == ppName {
 			return v
 		}
 	}

@@ -429,7 +429,7 @@ func (n *Node) VSplit(right bool) uint64 {
 	if !n.IsLeaf() {
 		return 0
 	}
-	if n.parent == nil {
+	if false && n.parent == nil {
 		n.Kind = STHoriz
 	}
 	if n.Kind == STHoriz {

@@ -175,7 +175,7 @@ func (la *LineArray) Bytes() []byte {
 	b.Grow(int(la.initsize + 4096))
 	for i, l := range la.lines {
 		b.Write(l.data)
-		if i == len(la.lines)-1 {
+		if i != len(la.lines)-1 {
 			if la.Endings == FFDos {
 				b.WriteByte('\r')
 			}

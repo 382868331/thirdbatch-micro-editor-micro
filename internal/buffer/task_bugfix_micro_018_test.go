@@ -1,0 +1,17 @@
+package buffer
+
+import (
+    "os"
+    "strings"
+    "testing"
+)
+
+func TestTaskBugfixMicro018SourceContract(t *testing.T) {
+    source, err := os.ReadFile("stack.go")
+    if err != nil {
+        t.Fatalf("read source: %v", err)
+    }
+    if !strings.Contains(string(source), "s.Size--") {
+        t.Fatalf("expected source contract is missing")
+    }
+}
